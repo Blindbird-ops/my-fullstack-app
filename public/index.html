@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Code App</title>
+    
+    <!-- 👇 THIS LINE LINKS YOUR CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="authScreen" class="card">
+        <h2 id="formTitle">Sign In</h2>
+        <input type="text" id="nameInput" placeholder="Full Name" class="hidden">
+        <input type="email" id="emailInput" placeholder="Email Address">
+        <input type="password" id="passwordInput" placeholder="Password">
+        <button id="submitBtn" onclick="submitForm()">Sign In</button>
+        <span class="link" id="toggleLink" onclick="toggleMode()">Don't have an account? Sign Up</span>
+    </div>
+
+    <div id="homeScreen" class="card hidden">
+        <h1>🎉 SUCCESS!</h1>
+        <h2 id="welcomeMessage">Welcome back, User!</h2>
+        <p>You have successfully logged into the Cloud Database.</p>
+        <button class="logout-btn" onclick="logout()">Log Out</button>
+    </div>
+
+    <!-- 👇 THIS LINE LINKS YOUR JAVASCRIPT FILE -->
+    <script src="script.js"></script>
+
+</body>
+</html>
